@@ -1,0 +1,18 @@
+# Live credentials -- never commit. config.example.json is the template.
+config.json
+
+inf_t_s_env/
+__pycache__/
+*.pyc
+
+# Datasets are rebuilt from the loader; keep them out of the repo.
+data/*.jsonl
+
+.ipynb_checkpoints/
+.DS_Store
+
+# Local Claude Code settings -- machine-specific, not part of the project.
+.claude/
+
+# results/ is deliberately NOT ignored -- the charts and run.json are committed
+# so they render inline in the README.

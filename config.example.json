@@ -1,0 +1,14 @@
+{
+  "_comment": "Copy this file to config.json and paste your key(s) in. config.json is gitignored; this template is not. Only the backend you actually run needs a key -- the mock backend needs none. Leaving a field as <paste ...> means 'unset', so unused providers can stay untouched.",
+
+  "openai_api_key": "<paste your OpenAI key here>",
+  "anthropic_api_key": "<paste your Anthropic key here>",
+  "gemini_api_key": "<paste your Gemini key here>",
+
+  "_models_comment": "Default model per backend, used when --model is not passed. --model always wins.",
+  "models": {
+    "openai": "gpt-4o-mini",
+    "anthropic": "claude-haiku-4-5-20251001",
+    "gemini": "gemini-2.5-flash"
+  }
+}
